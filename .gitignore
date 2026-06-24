@@ -1,0 +1,17 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.ilk
+*.pdb
+build/
+bin/
+Debug/
+Release/
+x64/
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db
